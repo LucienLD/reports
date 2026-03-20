@@ -17,4 +17,4 @@ In collaboration with J. Bosmean \& M. Pejovic, as part of the course of "Hydrod
 Flow control using Deep Reinforcement Learning: application to the Von Karmán vortex street, bassed on the paper by R. Paris *et. al* " Robust flow control and optimal
 sensor placement using deep reinforcement learning." *Journal of Fluid Mechanics*, **DOI: 10.1017/jfm.2020.1170**
 
-In collaboration with J. Bosmean \& M. Pejovic, as part of the course of "Optimization", taught by Prof. T. Sayadi.
+In collaboration with J. Bosmean \& C. Gouy, as part of the course of "Optimization", taught by Prof. T. Sayadi.
