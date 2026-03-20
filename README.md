@@ -8,7 +8,7 @@ In collaboration with R. Gondallier de Tugny, as part of the course of "Instabil
 
 
 ## Report_instabilities
-Study of the boundary layer instabilities. \
+Study of the boundary layer instabilities. 
 
 In collaboration with J. Bosmean \& M. Pejovic, as part of the course of "Hydrodynamic Instabilities", taught by Prof. L. Lesshaft.
 
